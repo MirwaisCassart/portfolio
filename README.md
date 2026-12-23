@@ -6,7 +6,7 @@ Portfolio professionnel présentant mes stages, projets, compétences et parcour
 
 ## À propos
 
-Technicien informatique junior, diplômé d'un BTS SIO option SISR. Recherche un poste en CDI ou CDD (support, systèmes & réseaux), disponible dès le 23 novembre 2026.
+Technicien informatique junior, diplômé d'un BTS SIO option SISR. Recherche un poste en CDI, CDD ou alternance (support, systèmes & réseaux), disponible immédiatement.
 
 ## Contenu du site
 
